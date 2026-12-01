@@ -1,0 +1,6 @@
+docxtpl>=0.16.7
+
+[dev]
+pytest>=7
+ruff>=0.4
+mypy>=1.8

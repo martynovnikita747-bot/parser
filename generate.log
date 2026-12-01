@@ -1,0 +1,10 @@
+14:52:02 [ERROR] reportgen: не удалось прочитать contractors.json: [Errno 2] No such file or directory: 'contractors.json'
+14:55:43 [ERROR] reportgen: не удалось прочитать contractors.json: [Errno 2] No such file or directory: 'contractors.json'
+14:57:46 [ERROR] reportgen: не удалось прочитать contractors.json: [Errno 2] No such file or directory: 'contractors.json'
+14:58:35 [ERROR] reportgen: некорректный JSON в contractors.json: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+15:00:46 [INFO] reportgen: загружено записей: 1
+15:12:00 [INFO] reportgen.generator: ООО Ромашка: сохранено → output\report_7701234567.docx
+15:12:04 [INFO] reportgen: загружено записей: 1
+15:12:07 [INFO] reportgen.generator: ООО Ромашка: сохранено → output\report_7701234567.docx
+15:13:44 [INFO] reportgen: загружено записей: 1
+15:13:46 [INFO] reportgen.generator: ООО Ромашка: сохранено → output\report_7701234567.docx
